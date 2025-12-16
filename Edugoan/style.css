@@ -1,0 +1,624 @@
+body {
+      
+  margin:0; 
+  padding:0;
+  font-family: Arial, sans-serif;
+    }
+    /* Navbar */
+    
+    
+    .navbar {
+      background-color: white;
+      color: #ff5a00;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+.logo-background{
+  width: 93px;
+}
+    .navbar-brand {
+    font-size: 35px !important;
+    font-weight: bold;
+    color: white !important;
+    }
+    .navbar-nav .nav-link {
+      color: #f19408 !important;
+      font-weight: 500;
+      text-align: center;
+    }
+    .dynamic-years a {
+    text-decoration: none;
+    font-size: 58px;
+    font-weight: 900;
+    color: #ff9900 !important;
+    font-family: More Suger, cursive;
+    margin-right: 10px;
+}
+
+
+.yrs {
+    font-family: "Bimbo", cursive;
+    font-size: 20px;
+   color: black;
+    font-weight: normal;
+    vertical-align: super;
+    margin-top: 20px !important;
+}
+.btn-btn-dark{
+      
+      color: white;
+      font-weight: 600;
+      border: none;
+    }
+
+
+    .navbar-nav .nav-link:hover {
+      color: black !important;
+    }
+    
+.text-bck{
+  font-size: 30px !important;
+}
+    
+   .marginp{
+    margin-left: 2px !important;
+   } 
+    .text-start {
+      color:white;
+      font-size: 28px;
+      margin-bottom: 25px;
+      overflow: hidden;
+      font-weight: 800;
+
+      
+    }
+    
+    .text{
+      color: #8d8383 !important;
+    font-size: 16px;
+    margin-bottom: 25px;
+    overflow: hidden;
+    margin-top: -16px;
+    }
+   
+  .custom-btnn {
+  width: 22%;       
+      max-width: 300px; 
+      display: block;   
+      margin: auto; 
+      background: linear-gradient(to right, orange, red); 
+      font-weight: 700;
+border: none !important;
+color: black !important; 
+font-size: 16px !important;  
+  }
+  .btnn{
+    background: #000;
+    color: white;
+    border-radius: 30px;
+    width: 98px;
+  }
+.btnnn{
+  background: linear-gradient(to right, orange, red); 
+}
+
+.custom-btnn:hover {
+  opacity: 0.9;
+}
+.gradient-line {
+ width: 41%;
+    height: 19px;
+    background: linear-gradient(to right, orange, red);
+    clip-path: polygon(0 50%, 101% 0, 104% 50%, 98% 100%);
+    border-radius: 0 50px 50px 0;
+    align-items: center;
+    margin-top: -47px;
+}
+    .btn-gradient {
+    background: linear-gradient(90deg, #ff512f, #f09819); /* Red → Orange */
+    color: #fff;
+    border: none;
+    transition: all 0.3s ease;
+  }
+  .btn-gradient:hover {
+    background: linear-gradient(90deg, #f09819, #ff512f); /* Hover पर उल्टा */
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  }
+  .ratio>* {
+    position: absolute;
+    top: 3px;
+    left: 0;
+    width: 109%;
+    height: 227% !important;
+}
+    .orange-line {
+      
+    background: #ff5a00;
+    border-radius: 2px;
+    margin-top: -15px;
+    width: 100%;
+    height: 28px;
+    background: linear-gradient(to right, transparent 0%, #ff5a00 30%, #ff5a00 100%);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 40%);
+    }
+.main{
+  font-weight:400;
+margin-top: -108px;
+}
+    .services {
+      padding: 48px 0;
+      text-align: center;
+      background: #fff;
+    }
+    .services h2 {
+      font-weight: 700;
+      font-size: 28px;
+      position: relative;
+      display: inline-block;
+      color: #111;
+    }
+    .services h2::after {
+      content: "";
+    display: block;
+    height: 8px;
+    margin-top: 4px;
+    width: 102%;
+    height: clamp(6px, 5vw, 30px);
+    background: linear-gradient(to right, orange, red);
+    clip-path: polygon(0 100%, 100% 0, 100% 85%);
+    border-radius: 0 20px 25px 0;
+}
+ .main-point{
+  font-size: 24px;
+  color: #111;
+  margin-top: -53px;
+  font-weight: 700;
+} 
+.card-img-top {
+  height: 218px;       /* ya jitni height chahiye */
+  object-fit: cover; 
+  width: 500px;  
+ 
+}
+.card-text{
+  font-size: 15px;
+  font-weight: 800;
+}
+.card{
+  width: 500px;
+  /* box-shadow: 0 2px 13px rgba(-29, 0, 0, 0.2) */
+  position: relative;
+  overflow: hidden;
+}
+
+
+
+.card-main{
+  margin-top: -19px;
+    margin-left: 1px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #837575;
+    
+}
+
+.custom-btn {
+      width: 70%;       /* har screen pe 80% */
+      max-width: 300px; /* bada screen pe bhi jyada stretch na ho */
+      display: block;   /* margin auto ke liye */
+      margin: auto; 
+      background: linear-gradient(to right, orange, red); 
+      font-weight: 700;
+border: none !important;
+color: black !important;   /* beech me align */
+    }
+    .title-gradient {
+      font-size: 62px;
+  font-weight: 700;
+  background: linear-gradient(to right, orange, red); 
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-left: 16px;
+}
+.text-gradient{
+  font-size: 29px;
+  font-weight: 700;
+  background: linear-gradient(to right, orange, red); 
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-top: -17px;
+  margin-left: -5px;
+}
+.card-bodyy {
+       /* card ko white background */
+  padding: 20px;          /* andar spacing */
+  
+  margin-bottom: 15px;    /* niche gap taki overlap na ho */
+  position: relative;     
+}
+.ll{
+  font-size: 30px;
+  font-weight: 700;
+  margin-top: -12px;
+text-align: center;
+}
+.center-img{
+  height: 400px !important;
+}
+/* .gradient-text {
+  font-weight: bold;
+  background: linear-gradient(to right, orange, red); 
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+} */
+
+
+
+
+.shield {
+    aspect-ratio: 1 / 1.1;
+    clip-path: polygon(50% -25%, 100% 20%, 100% 70%, 50% 100%, 0 70%, 0 20%);
+    border: 2px solid orangered;
+    object-fit: cover;
+    transition: transform 0.3s 
+ease, border-color 0.3s 
+ease;
+    background-color: black;
+    border-radius: 116px;
+    margin-bottom: 20px;
+}
+
+  /* Hover effect */
+  .shield:hover {
+    transform: scale(1.05);
+    border-color: orange;
+    box-shadow: 0px 5px 15px rgba(255, 100, 0, 0.4);
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    background: linear-gradient(90deg, #ff0000, #ff7300);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+  }
+  .gradient-textt {
+    background: linear-gradient(90deg, #ff0000, #ff7300);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+  }
+  .mentors-text{
+    font-size: 20px;
+    font-weight: 500;
+    color: gray;
+   border: none;
+  
+  }
+  .text-body{
+    font-size: 15px;
+  }
+      .col-lg-2 {
+        flex: 0 0 auto;
+        width: 130px !important;
+    }
+     .inspring-story{
+      background-color: #f09819 !important;
+      color: white;
+      width: 213px;
+     }
+
+    .success_story{
+      margin: auto !important;
+      width: 85%;
+    }
+    .mentor-img{
+      width: 77% !important;
+    }
+  .card {
+      position: relative;
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      transition: transform .3s ease;
+    }
+
+   .card:hover {
+      transform: translateY(-6px);
+    } 
+
+    
+    .spotlight-card {
+  position: relative;
+  border-radius: 12px;
+  margin: 10px;
+  box-sizing: border-box;
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+  overflow: hidden;
+  z-index: 0;
+}
+
+/* 🔥 Border Light (Yellow + Red only) */
+.spotlight-card::before {
+  content: "";
+  position: absolute;
+  top: -2px; left: -2px; right: -2px; bottom: -2px;
+  border-radius: 14px;
+  background: linear-gradient(270deg, red, yellow, red);
+  background-size: 300% 300%;
+  z-index: -1;
+  animation: movingLight 6s linear infinite;
+}
+
+/* Mask for border only */
+.spotlight-card::after {
+  content: "";
+  position: absolute;
+  top: 4px; left: 4px; right: 4px; bottom: 4px;
+  background: #fff;
+  border-radius: 10px;
+  z-index: 1;
+}
+
+/* Light moves around (top → right → bottom → left) */
+@keyframes movingLight {
+  0%   { background-position: 0% 50%; }
+  25%  { background-position: 100% 50%; }
+  50%  { background-position: 100% 100%; }
+  75%  { background-position: 0% 100%; }
+  100% { background-position: 0% 50%; }
+}
+
+.spotlight-card h5,
+.spotlight-card p,
+.spotlight-card img {
+  position: relative;
+  z-index: 2; /* content upar dikhaye */
+}
+/* Button Style */
+.btn-gradient {
+  position: relative;
+  display: inline-block;
+  color: #000;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  background: #fff;
+  overflow: hidden;
+  z-index: 0;
+  transition: color 0.3s ease;
+}
+
+/* Border Effect */
+.btn-gradient::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  border-radius: 8px;
+  padding: 2px; /* border thickness */
+  background: linear-gradient(270deg, red, yellow, red);
+  background-size: 300% 300%;
+  animation: movingBorder 4s linear infinite;e
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: -1;
+}
+
+/* Hover effect – text color change */
+.btn-gradient:hover {
+  color: red;
+}
+
+/* Animation */
+@keyframes movingBorder {
+  0%   { background-position: 0% 50%; }
+  25%  { background-position: 100% 50%; }
+  50%  { background-position: 100% 100%; }
+  75%  { background-position: 0% 100%; }
+  100% { background-position: 0% 50%; }
+}
+.sonu-img{
+  max-width: 22% !important;
+}
+
+.companies-trust{
+  font-size: 30px;
+  
+}
+.gradient-text {
+  background: linear-gradient(90deg, orange, red);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Optional: responsive font sizing */
+.companies-trust {
+  font-size: clamp(1rem, 2.5vw, 1.5rem); /* auto-adjust font size */
+}
+
+
+.logo-img {
+  max-width: 100%;
+  height: 70px;       /* sabhi logos ki same height */
+  object-fit: contain; /* ratio safe rahe */
+}
+/* form css */
+
+body {
+      background: #f8f9fa;
+      font-family: Arial, sans-serif;
+    }
+    .custom-card {
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      overflow: hidden;
+    }
+    
+    .form-section {
+    background: linear-gradient(to right, #f5b134, #e94e4e);
+    padding: 25px;
+    color: #000;
+    height: 100%;
+}
+    .form-section h3 {
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      font-weight: bold;
+    }
+    .form-control, .form-select {
+      border-radius: 25px;
+    }
+    p
+    .btn-submit {
+  background: #fff !important;         /* White background */
+  color: #f4f1f1;           /* Gradient का dark color text */
+  font-weight: bold;
+  border-radius: 25px;
+  width: 100%;
+  border: 2px solid #ff5e62; /* Border for white button */
+  transition: 0.3s;
+}
+.btn-submit:hover {
+  background: #ff5e62;  /* Hover पर फिर gradient color */
+  color: #fff;
+}
+    .left-img {
+      background: #fff;
+    }
+    .left-img img {
+    width: 76%;
+    height: 118%;
+    object-fit: cover;
+}
+    label a {
+    color: rgb(221 229 241);
+    text-decoration: underline;
+}
+
+
+body {
+      background: #fff;
+      color: #000;
+      font-family: Arial, sans-serif;
+    }
+
+    /* 🔥 Glowing Border Box */
+    .gradient-box {
+      position: relative;
+      border-radius: 15px;
+      padding: 35px;
+      background: #fff;
+      z-index: 1;
+       box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .gradient-box::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 15px;
+      padding: 5px;
+      background: linear-gradient(90deg, red, orange, red, orange);
+      background-size: 300% 300%;
+      -webkit-mask: 
+        linear-gradient(#fff 0 0) content-box, 
+        linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+              mask-composite: exclude;
+      animation: moveGlow 4s linear infinite;
+      z-index: -1;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+
+    @keyframes moveGlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Gradient Buttons */
+    .gradient-btn {
+      background: linear-gradient(90deg, red, orange);
+      color: #fff;
+      font-weight: bold;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      transition: 0.4s ease-in-out;
+      box-shadow: 0 0 10px rgba(255, 69, 0, 0.7);
+    }
+
+    .gradient-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px rgba(255, 69, 0, 1);
+    }
+
+    /* Responsive Images */
+    .student-img {
+      border-radius: 12px;
+      width: 72%;
+      height: 200px;
+      object-fit: cover;
+    }
+    body {
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    text-align: left;
+    background-color: #fff;
+    color: #444;
+    overflow-x: hidden;
+}
+ .footer {
+      
+      color: #fff;
+      padding: 40px 20px;
+      margin-top: -181px;
+    }
+    .footer a {
+      color: #fff;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .footer h5 {
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+    .social-icons a {
+      font-size: 20px;
+      margin-right: 10px;
+      color: #fff;
+    }
+    .footer .row {
+      align-items: stretch; /* sab column equal height */
+    }
+    .footer-logo img {
+      max-width: 120px;
+      height: auto;
+    }
+  
+  .btn-responsive {
+  flex: 1 1 100px;   /* har button kam se kam 200px le */
+  max-width: 250px; /* jyada bada na ho */
+  text-align: center;
+  padding: 10px 20px;
+}
+.student-img2{
+  width: 500px;
+  height: 100px;
+ 
+}
+
+
